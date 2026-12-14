@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Photography portfolio of Guillermo Gamón.">
+  <title>Guillermo Gamón — Photography</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <aside class="sidebar">
+      <a class="wordmark" href="#home" aria-label="Guillermo Gamón home">Guillermo<br>Gamón</a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#home" data-page="home">HOME</a>
+        <div class="work-nav" id="workNav">
+          <a href="#work" data-page="work" class="work-link">WORK</a>
+          <div class="work-subnav" id="workSubnav" aria-label="Work categories">
+            <div class="category-group">
+              <a href="#travel" data-category="travel" class="category-link">TRAVEL</a>
+              <div class="destination-subnav" id="destinationSubnav" aria-label="Travel destinations"></div>
+            </div>
+            <a href="#architecture" data-category="architecture" class="category-link">ARCHITECTURE</a>
+            <a href="#portraits" data-category="portraits" class="category-link">PORTRAITS</a>
+            <a href="#street" data-category="street" class="category-link">STREET</a>
+          </div>
+        </div>
+        <a href="#journal" data-page="journal">JOURNAL</a>
+        <a href="#about" data-page="about">ABOUT</a>
+        <a href="#contact" data-page="contact">CONTACT</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>PHOTOGRAPHER</span>
+        <span>FRANKFURT / ASUNCIÓN</span>
+      </div>
+    </aside>
+
+    <main id="mainContent" class="main-content" tabindex="-1">
+      <div class="loading-note">Loading photographs…</div>
+    </main>
+  </div>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+    <button class="lightbox-arrow previous" id="lightboxPrevious" aria-label="Previous image">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImage" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-arrow next" id="lightboxNext" aria-label="Next image">›</button>
+  </div>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
