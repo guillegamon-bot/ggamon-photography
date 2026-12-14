@@ -63,6 +63,24 @@ window.PORTFOLIO = {
             { image: "assets/images/spain-01.jpg", alt: "Spain photograph", caption: "Spain" },
             { image: "assets/images/spain-02.jpg", alt: "Spain photograph", caption: "Spain" }
           ]
+        },
+        {
+          name: "Egypt",
+          slug: "egypt",
+          cover: "assets/images/egypt-cover.jpg",
+          photos: [
+            { image: "assets/images/egypt-01.jpg", alt: "Egypt photograph", caption: "Egypt" },
+            { image: "assets/images/egypt-02.jpg", alt: "Egypt photograph", caption: "Egypt" }
+          ]
+        },
+        {
+          name: "Luxembourg",
+          slug: "luxembourg",
+          cover: "assets/images/luxembourg-cover.jpg",
+          photos: [
+            { image: "assets/images/luxembourg-01.jpg", alt: "Luxembourg photograph", caption: "Luxembourg" },
+            { image: "assets/images/luxembourg-02.jpg", alt: "Luxembourg photograph", caption: "Luxembourg" }
+          ]
         }
       ]
     },
