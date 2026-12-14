@@ -2,18 +2,17 @@
    The site uses regular weight by default and bold only for the wordmark
    and the currently selected navigation item. */
 @font-face {
-  font-family: "Open Sauce";
-  src: url("assets/fonts/OpenSauceOne-Regular.woff2") format("woff2");
-  font-style: normal;
+  font-family: 'Open Sauce';
+  src: url('./assets/fonts/OpenSauceOne-Regular.ttf') format('truetype');
   font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Open Sauce";
-  src: url("assets/fonts/OpenSauceOne-Bold.woff2") format("woff2");
   font-style: normal;
+}
+
+@font-face {
+  font-family: 'Open Sauce';
+  src: url('./assets/fonts/OpenSauceOne-Bold.ttf') format('truetype');
   font-weight: 700;
-  font-display: swap;
+  font-style: normal;
 }
 
 :root {
