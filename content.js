@@ -99,6 +99,24 @@ window.PORTFOLIO = {
             { image: "assets/images/brazil-01.jpg", alt: "Brazil photograph", caption: "Brazil" },
             { image: "assets/images/brazil-02.jpg", alt: "Brazil photograph", caption: "Brazil" }
           ]
+        },
+        {
+          name: "UK",
+          slug: "uk",
+          cover: "assets/images/uk-cover.jpg",
+          photos: [
+            { image: "assets/images/uk-01.jpg", alt: "UK photograph", caption: "UK" },
+            { image: "assets/images/uk-02.jpg", alt: "UK photograph", caption: "UK" }
+          ]
+        },
+        {
+          name: "Norway",
+          slug: "norway",
+          cover: "assets/images/norway-cover.jpg",
+          photos: [
+            { image: "assets/images/norway-01.jpg", alt: "Norway photograph", caption: "Norway" },
+            { image: "assets/images/norway-02.jpg", alt: "Norway photograph", caption: "Norway" }
+          ]
         }
       ]
     },
