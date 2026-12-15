@@ -81,6 +81,24 @@ window.PORTFOLIO = {
             { image: "assets/images/luxembourg-01.jpg", alt: "Luxembourg photograph", caption: "Luxembourg" },
             { image: "assets/images/luxembourg-02.jpg", alt: "Luxembourg photograph", caption: "Luxembourg" }
           ]
+        },
+        {
+          name: "Italy",
+          slug: "italy",
+          cover: "assets/images/italy-cover.jpg",
+          photos: [
+            { image: "assets/images/italy-01.jpg", alt: "Italy photograph", caption: "Italy" },
+            { image: "assets/images/italy-02.jpg", alt: "Italy photograph", caption: "Italy" }
+          ]
+        },
+        {
+          name: "Brazil",
+          slug: "brazil",
+          cover: "assets/images/brazil-cover.jpg",
+          photos: [
+            { image: "assets/images/brazil-01.jpg", alt: "Brazil photograph", caption: "Brazil" },
+            { image: "assets/images/brazil-02.jpg", alt: "Brazil photograph", caption: "Brazil" }
+          ]
         }
       ]
     },
