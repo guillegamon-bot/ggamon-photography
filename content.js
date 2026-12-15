@@ -131,7 +131,7 @@ window.PORTFOLIO = {
     text: "Stories, notes and photographs from along the way. Journal entries can be added here as the portfolio grows."
   },
   contact: {
-    email: "hello@guillermogamon.com",
+    email: "guillegamon@gmail.com",
     instagram: "https://www.instagram.com/"
   }
 };
