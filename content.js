@@ -50,7 +50,7 @@ window.PORTFOLIO = {
           slug: "morocco",
           cover: "assets/images/morocco-cover.jpg",
           photos: [
-            { image: "assets/images/morocco-01.jpg", alt: "Morocco photograph", caption: "Morocco" },
+            { image: "assets/images/morocco-01.jpg", alt: "Morocco photograph", caption: "Rabat, November 2025." },
             { image: "assets/images/morocco-02.jpg", alt: "Morocco photograph", caption: "Morocco" },
             { image: "assets/images/morocco-03.jpg", alt: "Morocco photograph", caption: "Morocco" }
           ]
