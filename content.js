@@ -151,5 +151,8 @@ window.PORTFOLIO = {
   contact: {
     email: "guillegamon@gmail.com",
     instagram: "https://www.instagram.com/"
+
+
+    All photographs on this website are protected by copyright. Reproduction or use without prior permission is prohibited.
   }
 };
