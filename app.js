@@ -71,7 +71,7 @@
     main.innerHTML = featured.length
       ? `<div class="home-feature">${imageCard(featured[0], 0)}</div>`
       : `<p class="empty-note">Add a featured photograph in content.js.</p>`;
-    bindGrid(featured);
+ 
   }
 
   function renderWork() {
