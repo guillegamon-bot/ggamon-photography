@@ -122,7 +122,7 @@ window.PORTFOLIO = {
     },
     architecture: {
       photos: [
-        { image: "assets/images/architecture-01.jpg", alt: "Architecture photograph" },
+        { image: "assets/images/architecture-01.jpg", alt: "Architecture photograph", caption: "Frankfurt am Main, November 2025." },
         { image: "assets/images/architecture-02.jpg", alt: "Architecture photograph" }
       ]
     },
