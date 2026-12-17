@@ -169,6 +169,8 @@
   }
 
   function route() {
+    closeLightbox();
+    
     const raw = decodeURIComponent(location.hash.replace(/^#/, "") || "home");
     const parts = raw.split("/");
     const page = parts[0];
